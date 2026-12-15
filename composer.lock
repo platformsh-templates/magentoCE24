@@ -182,16 +182,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.412.1",
+            "version": "3.413.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "e9fbd996791ec73d336abbbeb5e1117e8a5b241b"
+                "reference": "88bb97e27a07152f9d0755ebb8d97f4c06331649"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/e9fbd996791ec73d336abbbeb5e1117e8a5b241b",
-                "reference": "e9fbd996791ec73d336abbbeb5e1117e8a5b241b",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/88bb97e27a07152f9d0755ebb8d97f4c06331649",
+                "reference": "88bb97e27a07152f9d0755ebb8d97f4c06331649",
                 "shasum": ""
             },
             "require": {
@@ -273,9 +273,9 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.412.1"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.413.0"
             },
-            "time": "2026-12-07T19:05:27+00:00"
+            "time": "2026-12-08T19:03:14+00:00"
         },
         {
             "name": "bacon/bacon-qr-code",
@@ -811,16 +811,16 @@
         },
         {
             "name": "colinmollenhour/php-redis-session-abstract",
-            "version": "v2.1.2",
+            "version": "v2.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/colinmollenhour/php-redis-session-abstract.git",
-                "reference": "defae6e34b0f6ce42e4be4f14f529d8932aea73a"
+                "reference": "9e3c73efa7879e52a360794022f289ff5838ffe5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/colinmollenhour/php-redis-session-abstract/zipball/defae6e34b0f6ce42e4be4f14f529d8932aea73a",
-                "reference": "defae6e34b0f6ce42e4be4f14f529d8932aea73a",
+                "url": "https://api.github.com/repos/colinmollenhour/php-redis-session-abstract/zipball/9e3c73efa7879e52a360794022f289ff5838ffe5",
+                "reference": "9e3c73efa7879e52a360794022f289ff5838ffe5",
                 "shasum": ""
             },
             "require": {
@@ -849,9 +849,9 @@
             "homepage": "https://github.com/colinmollenhour/php-redis-session-abstract",
             "support": {
                 "issues": "https://github.com/colinmollenhour/php-redis-session-abstract/issues",
-                "source": "https://github.com/colinmollenhour/php-redis-session-abstract/tree/v2.1.2"
+                "source": "https://github.com/colinmollenhour/php-redis-session-abstract/tree/v2.1.3"
             },
-            "time": "2025-05-05T07:31:11+00:00"
+            "time": "2026-12-08T19:08:12+00:00"
         },
         {
             "name": "composer/ca-bundle",
@@ -2149,16 +2149,16 @@
         },
         {
             "name": "firebase/php-jwt",
-            "version": "v7.2.3",
+            "version": "v7.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/php-jwt.git",
-                "reference": "ecdd27ef66427d8c2e9f143d034a0cb8618e4612"
+                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/ecdd27ef66427d8c2e9f143d034a0cb8618e4612",
-                "reference": "ecdd27ef66427d8c2e9f143d034a0cb8618e4612",
+                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/80013d089d8de1b69c8cf4b495d44c11738d8ef3",
+                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3",
                 "shasum": ""
             },
             "require": {
@@ -2167,7 +2167,7 @@
             "require-dev": {
                 "guzzlehttp/guzzle": "^7.4||^8.0",
                 "phpfastcache/phpfastcache": "^9.2",
-                "phpseclib/phpseclib": "~3.0",
+                "phpseclib/phpseclib": "^3.0||^4.0.1",
                 "phpspec/prophecy-phpunit": "^2.2",
                 "phpunit/phpunit": "^9.5",
                 "psr/cache": "^2.0||^3.0",
@@ -2217,9 +2217,9 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/php-jwt/issues",
-                "source": "https://github.com/googleapis/php-jwt/tree/v7.2.3"
+                "source": "https://github.com/googleapis/php-jwt/tree/v7.3.0"
             },
-            "time": "2026-12-07T23:48:04+00:00"
+            "time": "2026-12-09T00:57:42+00:00"
         },
         {
             "name": "friendsofphp/proxy-manager-lts",
@@ -2826,7 +2826,7 @@
         },
         {
             "name": "illuminate/collections",
-            "version": "v12.75.0",
+            "version": "v12.76.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/collections.git",
@@ -2886,7 +2886,7 @@
         },
         {
             "name": "illuminate/conditionable",
-            "version": "v12.75.0",
+            "version": "v12.76.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/conditionable.git",
@@ -2932,7 +2932,7 @@
         },
         {
             "name": "illuminate/config",
-            "version": "v12.75.0",
+            "version": "v12.76.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/config.git",
@@ -2980,7 +2980,7 @@
         },
         {
             "name": "illuminate/contracts",
-            "version": "v12.75.0",
+            "version": "v12.76.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/contracts.git",
@@ -3028,7 +3028,7 @@
         },
         {
             "name": "illuminate/macroable",
-            "version": "v12.75.0",
+            "version": "v12.76.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/macroable.git",
@@ -9365,11 +9365,11 @@
         },
         {
             "name": "magento/module-data-exporter",
-            "version": "103.6.1",
+            "version": "103.6.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-module-data-exporter-103.6.1.0.zip",
-                "shasum": "7f06af5726a399bb5b6a34289953ae64bf65b2f2"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-module-data-exporter-103.6.2.0.zip",
+                "shasum": "6a78cb0d1269329a3f0ed5c418caadf94bbb8ead"
             },
             "require": {
                 "magento/framework": ">=103.0.4",
@@ -10239,11 +10239,11 @@
         },
         {
             "name": "magento/module-graph-ql-server",
-            "version": "1.0.4",
+            "version": "1.0.5",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-module-graph-ql-server-1.0.4.0.zip",
-                "shasum": "d9843079dba90ac004c36beab213a3b7040b31f4"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-module-graph-ql-server-1.0.5.0.zip",
+                "shasum": "8c391790ad29d06f4652104bd1bab904fccf1926"
             },
             "require": {
                 "magento/framework": "^103.0.0",
@@ -15358,11 +15358,11 @@
         },
         {
             "name": "magento/module-query-xml",
-            "version": "103.6.1",
+            "version": "103.6.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-module-query-xml-103.6.1.0.zip",
-                "shasum": "90cd2be4d1a779f467f858218a42c292c6595a66"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-module-query-xml-103.6.2.0.zip",
+                "shasum": "d5c76aaa201a6c289698ec6f746a5574ce1c0e6a"
             },
             "require": {
                 "magento/framework": ">=103.0.4",
@@ -16745,18 +16745,18 @@
         },
         {
             "name": "magento/module-saas-common",
-            "version": "103.6.1",
+            "version": "103.6.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-module-saas-common-103.6.1.0.zip",
-                "shasum": "4db83072877993794fb6fb1ef21965ba751623a8"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-module-saas-common-103.6.2.0.zip",
+                "shasum": "344dd0476021d70f20f01ba230fbbc568a7f3f54"
             },
             "require": {
                 "magento/framework": ">=103.0.4",
                 "magento/module-data-exporter": "^103.3.4",
                 "magento/module-indexer": ">=100.4.4",
-                "magento/module-services-id": "^3.1.2",
-                "magento/services-connector": "^1.2.5",
+                "magento/module-services-id": "^3.3.6",
+                "magento/services-connector": "^1.3.9",
                 "php": ">=8.1.0"
             },
             "require-dev": {
@@ -17297,16 +17297,16 @@
         },
         {
             "name": "magento/module-services-id",
-            "version": "3.3.5",
+            "version": "3.3.6",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-module-services-id-3.3.5.0.zip",
-                "shasum": "961386df61d6c8c925745faab82eeabf1770df75"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-module-services-id-3.3.6.0.zip",
+                "shasum": "a6f0de4a578b1737acafe9b6b02b7879343e5042"
             },
             "require": {
                 "magento/framework": ">=102.0.0 <104.0.0",
                 "magento/module-config": ">=101.1.0 <101.3.0",
-                "magento/services-connector": "^1.3.8",
+                "magento/services-connector": "^1.3.9",
                 "php": "~7.2.0||~7.3.0||~7.4.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0"
             },
             "type": "magento2-module",
@@ -17326,18 +17326,18 @@
         },
         {
             "name": "magento/module-services-id-graph-ql-server",
-            "version": "1.1.12",
+            "version": "1.1.14",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-module-services-id-graph-ql-server-1.1.12.0.zip",
-                "shasum": "8f3efb8967d938bdd40813540231d2930a3b66d7"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-module-services-id-graph-ql-server-1.1.14.0.zip",
+                "shasum": "6ace40f8dcdbdf49c64b62c4dcc90f247acc4131"
             },
             "require": {
                 "magento/framework": ">=102.0.0 <104.0.0",
                 "magento/module-admin-graph-ql-server": "^1.0.5",
                 "magento/module-backend": ">=101.0.0 <103.0.0",
-                "magento/module-services-id": "^3.3.5",
-                "magento/services-connector": "^1.3.8",
+                "magento/module-services-id": "^3.3.6",
+                "magento/services-connector": "^1.3.9",
                 "php": "~7.2.0||~7.3.0||~7.4.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0"
             },
             "type": "magento2-module",
@@ -17357,19 +17357,19 @@
         },
         {
             "name": "magento/module-services-id-layout",
-            "version": "1.1.10",
+            "version": "1.1.11",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-module-services-id-layout-1.1.10.0.zip",
-                "shasum": "c108772b8e541d33a1329e1b2dd8aeb91f940b24"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-module-services-id-layout-1.1.11.0.zip",
+                "shasum": "9ed37bc37d90f96d1fd40833375b39da34ae827d"
             },
             "require": {
                 "magento/framework": ">=102.0.0 <104.0.0",
                 "magento/module-backend": ">=101.0.0 <103.0.0",
                 "magento/module-config": ">=101.1.0 <101.3.0",
-                "magento/module-graph-ql-server": "^1.0.4",
-                "magento/module-services-id": "^3.3.5",
-                "magento/module-services-id-graph-ql-server": "^1.1.12",
+                "magento/module-graph-ql-server": "^1.0.5",
+                "magento/module-services-id": "^3.3.6",
+                "magento/module-services-id-graph-ql-server": "^1.1.14",
                 "magento/module-store": ">=101.0.0 <101.2.0",
                 "php": "~7.2.0||~7.3.0||~7.4.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0"
             },
@@ -19193,11 +19193,11 @@
         },
         {
             "name": "magento/services-connector",
-            "version": "1.3.8",
+            "version": "1.3.9",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-services-connector-1.3.8.0.zip",
-                "shasum": "706a9d1287b10a111f035a0f5fd8143fa716c0be"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-services-connector-1.3.9.0.zip",
+                "shasum": "71f668a63683f34541aa06a7adfd20ef8165d259"
             },
             "require": {
                 "firebase/php-jwt": "^6.0.0||^7.0.0",
@@ -19222,23 +19222,23 @@
         },
         {
             "name": "magento/services-id",
-            "version": "3.3.5",
+            "version": "3.3.7",
             "dist": {
                 "type": "zip",
-                "url": "https://mirror.mage-os.org/packages/additional/magento-services-id-3.3.5.0.zip",
-                "shasum": "7aabb1564cc98e3699a1cdf74ca3a9a0a6b4b579"
+                "url": "https://mirror.mage-os.org/packages/additional/magento-services-id-3.3.7.0.zip",
+                "shasum": "06fbb5d578bbd4aa3f7b109fccc65055e9ab5e80"
             },
             "require": {
                 "magento/framework": ">=102.0.0 <104.0.0",
                 "magento/module-admin-graph-ql-server": "^1.0.5",
                 "magento/module-backend": ">=101.0.0 <103.0.0",
                 "magento/module-config": ">=101.1.0 <101.3.0",
-                "magento/module-graph-ql-server": "^1.0.4",
-                "magento/module-services-id": "3.3.5",
-                "magento/module-services-id-graph-ql-server": "1.1.12",
-                "magento/module-services-id-layout": "1.1.10",
+                "magento/module-graph-ql-server": "^1.0.5",
+                "magento/module-services-id": "3.3.6",
+                "magento/module-services-id-graph-ql-server": "1.1.14",
+                "magento/module-services-id-layout": "1.1.11",
                 "magento/module-store": ">=101.0.0 <101.2.0",
-                "magento/services-connector": "^1.3.8",
+                "magento/services-connector": "^1.3.9",
                 "php": "~7.2.0||~7.3.0||~7.4.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0"
             },
             "type": "metapackage",
@@ -26753,16 +26753,16 @@
         },
         {
             "name": "webonyx/graphql-php",
-            "version": "v15.52.1",
+            "version": "v15.52.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webonyx/graphql-php.git",
-                "reference": "c173db0f9d454b43c400dd82de0f52b285ff8915"
+                "reference": "d34974c6b35d9dd8117866ff6f25cafae9c6fdcf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/c173db0f9d454b43c400dd82de0f52b285ff8915",
-                "reference": "c173db0f9d454b43c400dd82de0f52b285ff8915",
+                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/d34974c6b35d9dd8117866ff6f25cafae9c6fdcf",
+                "reference": "d34974c6b35d9dd8117866ff6f25cafae9c6fdcf",
                 "shasum": ""
             },
             "require": {
@@ -26815,7 +26815,7 @@
             ],
             "support": {
                 "issues": "https://github.com/webonyx/graphql-php/issues",
-                "source": "https://github.com/webonyx/graphql-php/tree/v15.52.1"
+                "source": "https://github.com/webonyx/graphql-php/tree/v15.52.5"
             },
             "funding": [
                 {
@@ -26827,7 +26827,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-12-04T13:47:02+00:00"
+            "time": "2026-12-08T15:48:48+00:00"
         },
         {
             "name": "wikimedia/less.php",
